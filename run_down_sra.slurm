@@ -6,7 +6,7 @@
 #SBATCH --partition=defq
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=2G
-#SBATCH --time=24:00:00
+#SBATCH --time=14-00:00:00
 #SBATCH -o slurm.%A.o
 #SBATCH -e slurm.%A.e
 
