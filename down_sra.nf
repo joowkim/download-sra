@@ -21,8 +21,7 @@ process down_sra {
     // parallel-fastq-dump --sra-id ${sra_id} --threads 6  --split-files --gzip --tmpdir /mnt/beegfs/kimj32/tmp/fastq-dump-tmpdir
     """
         fasterq-dump --split-files "${sra_id}"
-        pigz ${sra_id}_1.fastq
-        pigz ${sra_id}_2.fastq
+        pigz -p ${task.cpus} *.fastq
     """
 }
 
